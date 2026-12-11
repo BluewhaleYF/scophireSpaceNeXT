@@ -1,5 +1,5 @@
 ---
-title: OS Odysseys
+title: OS Odyssey
 published: 2026-11-28
 publishedAt: 2026-11-28T13:00:00+08:00
 description: 一年之内，从 Windows 切换到 Linux 再切换到 macOS 的奇幻旅程
